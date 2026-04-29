@@ -1,0 +1,3 @@
+/workspaces/lab4-2/build/CMakeFiles/run_tests.dir
+/workspaces/lab4-2/build/CMakeFiles/edit_cache.dir
+/workspaces/lab4-2/build/CMakeFiles/rebuild_cache.dir
